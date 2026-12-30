@@ -1,0 +1,35 @@
+from pathlib import Path
+import json,csv,datetime,math
+D=Path(__file__).resolve().parents[1]/'docs'
+def load(n):return list(csv.DictReader((D/'data'/(n+'.csv')).open(encoding='utf-8-sig')))
+names='sipsn_berau sipsn_kaltim timbulan-sampah capaian komposisi-sampah sumber-sampah rth nilai-ikps bsu tpa'.split()
+data={n:load(n) for n in names}
+geo=json.loads((D/'geo/kecamatan_berau.geojson').read_text())
+assert len(set(f['properties']['kode_kec'] for f in geo['features']))==13
+def inside(x,y,ring):
+ return sum((a[1]>y)!=(b[1]>y) and x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0] for a,b in zip(ring,ring[1:]))%2
+def match(x,y,g):
+ return any(inside(x,y,p[0]) and not any(inside(x,y,r) for r in p[1:]) for p in ([g['coordinates']] if g['type']=='Polygon' else g['coordinates']))
+points=[]
+for r in data['bsu']:
+ x,y=float(r['lng']),float(r['lat'])
+ area=[f['properties']['kecamatan'] for f in geo['features'] if match(x,y,f['geometry'])]
+ r['kecamatan_spasial']=area[0] if len(area)==1 else 'perlu verifikasi'
+ points.append(dict(type='Feature',geometry=dict(type='Point',coordinates=[x,y]),properties=r))
+print([r['kecamatan_spasial'] for r in data['bsu']])
+(D/'geo/bsu.geojson').write_text(json.dumps(dict(type='FeatureCollection',features=points)),encoding='utf8')
+for name,rows in data.items():
+ assert rows and all(r['sumber'].startswith('https://sampahnasional.kemenlh.go.id/') and datetime.date.fromisoformat(r['tanggal_ambil']) for r in rows)
+ keys=[(r.get('tahun',r['tanggal_ambil']),r.get('nama',r.get('kabupaten'))) for r in rows]
+ assert len(keys)==len(set(keys)),name
+for r in data['capaian']:
+ assert abs(float(r['terkelola'])-float(r['pengurangan'])-float(r['penanganan']))<.02
+ assert abs(float(r['terkelola'])/float(r['timbulan'])*100-float(r['persen_terkelola']))<.02
+for r in data['komposisi-sampah']:
+ assert abs(sum(float(x) for x in list(r.values())[1:-2])-100)<.1
+for r in data['sipsn_berau']:
+ assert r['kabupaten'] in ('Kabupaten Berau','Kab. Berau') and 0<=float(r['persen_terkelola'])<=100
+ assert all(math.isfinite(float(r[k])) and float(r[k])>=0 for k in ['timbulan_ton_hari','bsu_aktif','persen_belum_terkelola'])
+data['geo']=geo['features']
+(D/'data.js').write_text('const data='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';',encoding='utf8')
+print('Validasi lintas tabel selesai')
