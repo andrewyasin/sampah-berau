@@ -1,0 +1,89 @@
+tahun,kategori,nama,status,masuk,terkelola,satuan,kecamatan_spasial,lat,lng,sumber,tanggal_ambil
+2023,BSI,BS Salam Lestari,A,23.5133,23.506,ton/tahun,Tanjung Redeb,2.1444289,117.500554,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSI,BS Salam Lestari,A,13.18015,13.1546,ton/tahun,Tanjung Redeb,2.1444289,117.500554,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSI,BS Salam Lestari,A,19.199,19.199,ton/tahun,Tanjung Redeb,2.1444289,117.500554,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2022,BSU,Bank Sampah Al-Inaabah,A,7800.0,0.0,kg/tahun,Tanjung Redeb,2.143612,117.485549,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,Bank Sampah Al-Inaabah,A,8400.0,8400.0,kg/tahun,Tanjung Redeb,2.143612,117.485549,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,BS SD IT Ash Shohwah,A,1392.0,1392.0,kg/tahun,Tanjung Redeb,2.14318,117.4816,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,Bank Sampah Unit MTsN Berau,A,876.0,876.0,kg/tahun,Tanjung Redeb,2.14925,117.49618,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,Bank Sampah Unit RSUD dr.ABDUL RIFAI,A,1944.0,1944.0,kg/tahun,Tanjung Redeb,2.1472,117.49259,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,BS RT.7 Kelurahan Gayam,A,360000.0,360000.0,kg/tahun,Tanjung Redeb,2.15063,117.50136,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,Bank Sampah Mutiara,A,612.0,612.0,kg/tahun,Sambaliung,1.953037,117.6200138,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,SMAN 4 Berau,A,912.0,912.0,kg/tahun,Sambaliung,2.1636195,117.5042629,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,BSU,BS MTM Al-Muhaimin,A,366.0,366.0,kg/tahun,Teluk Bayur,2.1499907,117.4720625,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah Al-Inaabah,A,3183.36,3088.56,kg/tahun,Tanjung Redeb,2.143612,117.485549,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,BS Amalia (RT.18 Kel.Tanjung Redeb),A,240.0,216.0,kg/tahun,Tanjung Redeb,2.1535653,117.4940208,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,BS RT.7 Kelurahan Gayam,A,516000.0,18780.0,kg/tahun,Tanjung Redeb,2.15063,117.50136,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah Mutiara,A,1251.6,1251.6,kg/tahun,Sambaliung,1.953037,117.6200138,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah syariah Universitas Muhammadiyah berau,A,4884.0,4176.0,kg/tahun,Tanjung Redeb,2.14446,117.50103,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah Tangguh Lestari,A,288.0,288.0,kg/tahun,Tanjung Redeb,2.138657,117.500761,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah BAHTERA,A,1534.8,1449.144,kg/tahun,Sambaliung,2.1609621,117.5681362,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah Berkah,A,132.0,132.0,kg/tahun,Gunung Tabur,2.465028,117.499423,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,"Bank Sampah MINI ""19""",A,565.2,565.2,kg/tahun,Tanjung Redeb,2.1376017,117.4939909,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah Cerah Ceria,A,349.92,349.92,kg/tahun,Tanjung Redeb,2.1589398,117.4961641,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah Beriman,A,947.1,893.1,kg/tahun,Sambaliung,2.1684413,117.569887,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2024,BSU,Bank Sampah Puri Sunggu,A,2990.4,2604.0,kg/tahun,Gunung Tabur,2.1906589,117.7272364,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah Al-Inaabah,A,3060.0,3060.0,kg/tahun,Tanjung Redeb,2.143612,117.485549,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,BS Amalia (RT.18 Kel.Tanjung Redeb),A,996.0,996.0,kg/tahun,Tanjung Redeb,2.1535653,117.4940208,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah Tangguh Lestari,A,288.0,288.0,kg/tahun,Tanjung Redeb,2.138657,117.500761,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah BAHTERA,A,930.0,930.0,kg/tahun,Sambaliung,2.1609621,117.5681362,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah Berkah,A,828.0,828.0,kg/tahun,Gunung Tabur,2.465028,117.499423,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,"Bank Sampah MINI ""19""",A,300.0,300.0,kg/tahun,Tanjung Redeb,2.1376017,117.4939909,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah Beriman,A,6192.0,6192.0,kg/tahun,Sambaliung,2.1684413,117.569887,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah Puri Sunggu,A,12072.0,12072.0,kg/tahun,Gunung Tabur,2.1906589,117.7272364,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah Hidayah,A,576.0,576.0,kg/tahun,Tanjung Redeb,2.1451124,117.4931756,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,Bank Sampah Mapan,A,684.0,684.0,kg/tahun,Tanjung Redeb,2.1441953,117.5061483,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2025,BSU,BS Bersetuu,A,864.0,864.0,kg/tahun,Sambaliung,1.9000953,117.3459705,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/bank-sampah,2026-12-30
+2023,KOMPOSTING,Komposting Pasar Adji Dilayas ,A,5.475,5.475,ton/tahun,Gunung Tabur,2.1682873,117.4736176,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2023,KOMPOSTING,Maggot LPM Kelurahan Gunung Panjang,A,3.65,3.65,ton/tahun,Tanjung Redeb,2.128168,117.482929,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,PT Berau Coal (Kantor Operasional),A,0.243455,0.243455,ton/tahun,Tanjung Redeb,2.1507399,117.4794416,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,"PT BERAU COAL SITE LATI, BINUNGAN, SAMBARATA, GURIMBANG",A,16.595455,16.595455,ton/tahun,Teluk Bayur,2.0701624,117.3042577,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,PT. BARA BERAU ABADI,A,0.024455,0.024455,ton/tahun,Teluk Bayur,2.0564263,117.2904826,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,PT. Berau Karetindo Lestari,A,25.708045,25.708045,ton/tahun,Segah,2.28941,116.9777991,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,PT. JABONTARA EKA KARSA,A,3.066,3.066,ton/tahun,Batu Putih,1.3121297,118.261144,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,Rsud dr.Abdul Rivai,A,0.243455,0.243455,ton/tahun,Tanjung Redeb,2.1469295,117.4924468,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,SDN 002 Sei Bebanir Bangun,A,0.121545,0.121545,ton/tahun,Tanjung Redeb,2.1575752,117.4996556,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,KOMPOSTING,SMP Negeri 1 Segah,A,1.0585,1.0585,ton/tahun,Segah,2.1861538,117.1156904,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Kantor Kepala Kampung Pegat Bukur,A,0.060809,0.060809,ton/tahun,Sambaliung,2.0343918,117.4648096,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting  Kampung  Long Duhung,A,1.095,1.095,ton/tahun,perlu verifikasi,,,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting  Kampung Long Keluh,A,2.43309,2.43309,ton/tahun,Kelay,1.9466031,116.756358,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting  Kampung Mapulu ,A,24.82,24.82,ton/tahun,Kelay,1.5790127,117.1880808,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting  Kampung Merasa,A,24.33309,24.33309,ton/tahun,Kelay,1.7846357,117.1182145,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting Kampung  Long Beliu,A,36.5,36.5,ton/tahun,Kelay,1.752472,116.7551808,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting Kampung Lesan Dayak,A,7.3,7.3,ton/tahun,perlu verifikasi,,,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting Kampung Merabu,A,3.65,3.65,ton/tahun,Kelay,1.4513148,117.0727164,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting Kampung Muara Lesan,A,2.43309,2.43309,ton/tahun,Kelay,1.7304378,117.0687935,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting Kampung Sido bangen,A,3.65,3.65,ton/tahun,Kelay,1.6453234,116.9267635,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT Berau Coal (Kantor Operasional),A,0.24309,0.24309,ton/tahun,Tanjung Redeb,2.1507399,117.4794416,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT Malindomas Perkebunan ,A,0.060809,0.060809,ton/tahun,Segah,2.2589701,117.0694918,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT. Anugerah Agung Prima Abadi,A,5.35309,5.35309,ton/tahun,Kelay,1.5525046,117.1824248,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT. Berau Karetindo Lestari,A,47.76609,47.76609,ton/tahun,Segah,2.28941,116.9777991,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT. JABONTARA EKA KARSA,A,3.406545,3.406545,ton/tahun,Batu Putih,1.3121297,118.261144,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT. Supra Bara Energi (Teluk),A,4.38,4.38,ton/tahun,Sambaliung,2.0906678,117.420211,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT.Berau Bara Abadi,A,0.050735,0.050735,ton/tahun,Segah,2.0564188,117.2106555,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting PT.INDO PUSAKA BERAU,A,4.31795,4.31795,ton/tahun,Tanjung Redeb,2.1544219,117.4935979,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting Rsud dr.Abdul Rivai,A,2.10459,2.10459,ton/tahun,Tanjung Redeb,2.1469295,117.4924468,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting SD NEGERI 001 Campur Sari,A,0.365,0.365,ton/tahun,Batu Putih,1.4750429,118.2840657,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting SD NEGERI 002 SEI BEBANIR BANGUN,A,0.8395,0.8395,ton/tahun,Tanjung Redeb,2.1575752,117.4996556,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting Site Office PT Berau Coal,A,27.9955,27.9955,ton/tahun,Tanjung Redeb,2.1527681,117.4915854,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting SMP Negeri 1 Segah,A,2.2703,2.2703,ton/tahun,Segah,2.1861538,117.1156904,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Komposting SMPN 002 Sambaliung,A,0.60809,0.60809,ton/tahun,Sambaliung,2.1593851,117.5596179,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,KOMPOSTING,Rumah Komposa RT. 11 Kelurahan Teluk Bayur,A,35.53275,35.53275,ton/tahun,Teluk Bayur,2.144136,117.425336,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2023,RK,Kompos TPA Bujangga,A,12.166545,12.166545,ton/tahun,Pulau Derawan,2.2791966,118.0908588,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2023,RK,Rumah Kompos Azzura,A,170.33309,170.33309,ton/tahun,Tanjung Redeb,2.15063,117.50136,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,RK,PT Hamparan Anugrah Abadi,A,1.606,1.606,ton/tahun,Segah,2.1024171,117.2487035,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2024,RK,Rumah Kompos Azzura,A,377.166545,377.16642455,ton/tahun,Tanjung Redeb,2.15063,117.50136,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,RK,Komposting Rumah Kompos Azzura (Sambaliung),A,39.84705,39.84705,ton/tahun,perlu verifikasi,,,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,RK,Komposting TPA Bujangga,A,0.33653,0.33653,ton/tahun,Pulau Derawan,2.2791966,118.0908588,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,RK,Komposting UPTD. Pertamanan dan Pemakaman DLHK Kab. Berau,A,30.68993,30.68993,ton/tahun,Tanjung Redeb,2.1582603,117.5020825,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2025,RK,PT Hamparan Anugrah Abadi,A,1.46,1.46,ton/tahun,Segah,2.1024171,117.2487035,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/komposting,2026-12-30
+2022,TPA,TPA Bujangga,A,24936.79989,24904.72004,ton/tahun,Teluk Bayur,2.14565,117.46768,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tpa-tpst,2026-12-30
+2022,TPA,TPA Talisayan,A,,,ton/tahun,Talisayan,1.6011111,118.1,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tpa-tpst,2026-12-30
+2023,TPA,TPA Bujangga,A,27370.55,27323.1,ton/tahun,Teluk Bayur,2.14565,117.46768,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tpa-tpst,2026-12-30
+2023,TPA,TPA Talisayan,A,1925.74001,1925.74001,ton/tahun,Talisayan,1.6011111,118.1,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tpa-tpst,2026-12-30
+2023,TPA,TPA Tanjung Batu,A,1761.85505,1761.85505,ton/tahun,Pulau Derawan,2.2737663,118.0755099,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tpa-tpst,2026-12-30
+2024,TPA,TPA Bujangga,A,30347.19418,30310.69418,ton/tahun,Teluk Bayur,2.14565,117.46768,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tpa-tpst,2026-12-30
+2025,TPA,TPA Bujangga,A,30742.48924,30742.48924,ton/tahun,Teluk Bayur,2.14565,117.46768,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tpa-tpst,2026-12-30
+2023,TPS3R,TPS 3R Milono,A,48.034002,47.997500174,ton/tahun,Tanjung Redeb,2.158039,117.505712,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tps3r-pdu-itf,2026-12-30
+2024,TPS3R,TPS 3R Milono,A,176.506695,171.944205368,ton/tahun,Tanjung Redeb,2.158039,117.505712,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tps3r-pdu-itf,2026-12-30
+2025,TPS3R,TPS 3R Milono,A,73.613197,73.132860291,ton/tahun,Tanjung Redeb,2.158039,117.505712,https://sampahnasional.kemenlh.go.id/portal-indikatif/fasilitas/tps3r-pdu-itf,2026-12-30

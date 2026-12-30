@@ -2,7 +2,7 @@
 
 [Buka dashboard](https://andrewyasin.github.io/sampah-berau/) · [Laporan Data Studio](https://datastudio.google.com/reporting/7fb58292-e564-4a06-8c1c-169b30547f17/page/tUBGG) · [SOP](panduan/SOP.md) · [Evaluasi teknis](reports/evaluasi.md)
 
-Gunakan Ringkasan untuk membaca kondisi pada tanggal pengambilan. Data tahunan memuat seri indikatif KLH. Pada Peta & fasilitas, pilih nama bank untuk melihat koordinat dan volume tahun 2024. Sumber data memuat CSV dan tautan KLH.
+Gunakan Ringkasan untuk membaca kondisi pada tanggal pengambilan. Data tahunan memuat seri indikatif KLH. Pada Peta & fasilitas, pilih tahun, jenis dan nama fasilitas untuk melihat koordinat dan volume. Sumber data memuat CSV dan tautan KLH.
 
 ## Menjalankan
 
@@ -35,3 +35,7 @@ Tabel indikatif dan fasilitas merupakan ekstraksi tersendiri, diperbarui dengan 
 | Akademisi | Metode terbuka, pengujian, keterbatasan dan bukti yang dapat ditelusuri |
 
 Tidak ada koneksi tulis ke Portal Satu Data Berau.
+
+## Impor fasilitas
+
+Untuk mereproduksi edisi awal, tempatkan ekspor Berau sesuai reports/ekspor.csv dalam satu folder privat. Instal openpyxl. Jalankan `python scripts/fasilitas.py folder_arsip 2026-12-30` pada salinan kerja kemudian `python scripts/build.py`. Gunakan tanggal pengambilan sebenarnya setiap kali mengimpor satu batch lengkap. Jangan mencampur tanggal. Importir membangun ulang tabel sehingga pastikan arsip lengkap dan bandingkan jumlah per tahun sebelum penggabungan. Jangan unggah berkas mentah sektor informal. Sumber peta terkini adalah fasilitas.csv dan fasilitas.geojson. Berkas bsu.csv serta bsu.geojson khusus contoh validasi tahun 2024. Logo Pemkab dan Satu Data berasal dari arsip lokal. Logo KLH diambil dari laman indikatif 30 Desember 2026.

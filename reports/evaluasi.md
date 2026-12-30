@@ -19,6 +19,10 @@ Proyek menghasilkan statistik deskriptif dari agregat administratif web. Otomasi
 | Beranda KLH mencatat 12 BSU aktif, [media mengutip DLHK](https://portalberau.online/2026/12/07/sampah-berau-capai-156-ton-per-hari-dlhk-pacu-pembentukan-150-bank-sampah/) menyebut 9 | DLHK mencocokkan daftar per unit dan tanggal kegiatan terakhir | Daftar aktif bertanggal |
 | TPA Bujangga 2025 mencatat 30.742,49 ton terkelola, capaian kabupaten 9.790,46 ton | DLHK memeriksa perlakuan open dumping dan kriteria pencatatan | Definisi disepakati |
 | Luas acuan RTH berubah dari 21.951,71 ke 36.962,38 km² pada 2024–2025 | Walidata meminta penjelasan daratan dan perairan | Metadata wilayah |
-| Rincian fasilitas lain dan koordinat TPA masih terbatas | DLHK meminta ekspor per jenis dan tahun serta konfirmasi titik | Berkas sumber dan uji spasial ulang |
+| Cakupan riwayat fasilitas belum lengkap | DLHK meminta ekspor per jenis dan tahun serta konfirmasi titik | Berkas sumber dan uji spasial ulang |
 
 Semua tautan pembanding diperiksa 30 Desember 2026. Data beranda 10,86% tidak langsung dibandingkan sebagai tren terhadap seri tahunan. Seluruh isu di atas masih terbuka.
+
+## Pembaruan uji spasial • 30 Desember 2026
+
+Sebanyak 24 ekspor berisi 175 catatan periode 2022–2025. Terdapat 87 catatan sektor informal yang diagregasi per tahun. Dari 88 catatan enam jenis fasilitas lainnya, 85 lolos uji spasial. Ini jumlah catatan fasilitas per tahun, bukan lokasi unik. Tahun 2025 mencakup 43 catatan dengan 40 titik layak peta. Koordinat komposting Long Duhung dan Lesan Dayak berada di luar batas acuan. Koordinat Rumah Kompos Azzura kosong. Ketiganya ditahan, mohon verifikasi DLHK. TPA Bujangga kini terpetakan berdasarkan ekspor resmi. Lihat [manifest](ekspor.csv) untuk URL, tanggal dan hash berkas.
