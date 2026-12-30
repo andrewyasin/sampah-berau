@@ -39,3 +39,7 @@ Tidak ada koneksi tulis ke Portal Satu Data Berau.
 ## Impor fasilitas
 
 Untuk mereproduksi edisi awal, tempatkan ekspor Berau sesuai reports/ekspor.csv dalam satu folder privat. Instal openpyxl. Jalankan `python scripts/fasilitas.py folder_arsip 2026-12-30` pada salinan kerja kemudian `python scripts/build.py`. Gunakan tanggal pengambilan sebenarnya setiap kali mengimpor satu batch lengkap. Jangan mencampur tanggal. Importir membangun ulang tabel sehingga pastikan arsip lengkap dan bandingkan jumlah per tahun sebelum penggabungan. Jangan unggah berkas mentah sektor informal. Sumber peta terkini adalah fasilitas.csv dan fasilitas.geojson. Berkas bsu.csv serta bsu.geojson khusus contoh validasi tahun 2024. Logo Pemkab dan Satu Data berasal dari arsip lokal. Logo KLH diambil dari laman indikatif 30 Desember 2026.
+
+## Penyegaran
+
+Saat halaman dibuka dan setiap jam selama terbuka, tampilan memeriksa ringkasan.json di main dan mempertahankan hasil lokal jika jaringan gagal. Pengambilan di KLH tetap mingguan. Google Sheets membaca CSV ringkasan. Visual utama Data Studio memakai URL Embed halaman interaktif, bukan grafik native dari Sheet. Laporan dapat dilihat siapa saja dengan tautan. Data DLHK dibaca dari pratinjau tanpa perubahan portal.

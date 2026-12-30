@@ -41,3 +41,5 @@ assert all(r['sumber'].startswith('https://data.beraukab.go.id/dataset/') and r[
 data['geo']=geo['features']
 (D/'data.js').write_text('const data='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';',encoding='utf8')
 print('Validasi lintas tabel selesai')
+
+(D/'data/ringkasan.json').write_text(json.dumps({n:data[n] for n in ['sipsn_berau','sipsn_kaltim']},ensure_ascii=True),encoding='utf8')
