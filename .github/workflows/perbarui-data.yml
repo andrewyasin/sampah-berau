@@ -1,0 +1,29 @@
+name: Perbarui data SIPSN
+on:
+  schedule:
+    - cron: '17 22 * * 0'
+  workflow_dispatch:
+  push:
+    paths: ['scripts/**', '.github/workflows/perbarui-data.yml', 'requirements.txt']
+permissions:
+  contents: write
+concurrency: sipsn-berau
+jobs:
+  validasi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.txt
+      - run: python tests/test_scrape.py
+      - run: python scripts/scrape_sipsn.py
+      - run: python scripts/validate.py
+      - run: |
+          if test -f scripts/build.py; then python scripts/build.py; fi
+          git config user.name "bot-data"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs reports
+          git diff --cached --quiet || git commit -m "Data KLH setelah pemeriksaan"
+          git push
