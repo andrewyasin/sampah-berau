@@ -35,6 +35,9 @@ assert len(features)==sum(bool(r['lat'] and r['lng']) for r in data['fasilitas']
 for ft in features:
  x,y=ft['geometry']['coordinates']
  assert sum(bool(match(x,y,g['geometry'])) for g in geo['features'])==1
+data['dlhk']=load('dlhk')
+assert len({(r['tahun'],r['indikator']) for r in data['dlhk']})==len(data['dlhk'])
+assert all(r['sumber'].startswith('https://data.beraukab.go.id/dataset/') and r['tanggal_ambil'] for r in data['dlhk'])
 data['geo']=geo['features']
 (D/'data.js').write_text('const data='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';',encoding='utf8')
 print('Validasi lintas tabel selesai')

@@ -1,0 +1,14 @@
+tahun,indikator,nilai,satuan,sumber,tanggal_ambil
+2022,Volume produksi,136.44,m³/hari,https://data.beraukab.go.id/dataset/volume-produksi-sampah-kabupaten-berau/resource/3e605145-3f0f-4255-8fec-60a979abd90d,2026-12-30
+2022,Volume terangkut,71.83,m³/hari,https://data.beraukab.go.id/dataset/volume-sampah-yang-terangkut-kabupaten-berau/resource/900f73a0-8dd9-4f28-be82-0c9e57e264bc,2026-12-30
+2022,Tempat pengumpulan sementara,26,unit,https://data.beraukab.go.id/dataset/jumlah-tempat-pengumpulan-sementara-tps-kabupaten-berau/resource/feba6495-80cf-4dad-ac7d-3c3d476e2600,2026-12-30
+2022,Kapasitas TPS,449,m³,https://data.beraukab.go.id/dataset/jumlah-daya-tampung-tempat-pengumpulan-sementara-kabupaten-berau/resource/012c922d-6f48-4948-8a4c-64efbf825988,2026-12-30
+2022,Tempat pemrosesan akhir,2,unit,https://data.beraukab.go.id/dataset/jumlah-tempat-pemrosesan-akhir-tpa-kabupaten-berau/resource/db399090-ed7a-41f0-81bc-8bf0d95c684e,2026-12-30
+2022,Ruang terbuka hijau,46,unit,https://data.beraukab.go.id/dataset/jumlah-ruang-terbuka-hijau-kabupaten-berau/resource/ee612bef-5fcc-4b5f-9d3b-76ff1b0f75a7,2026-12-30
+2022,Luas ruang terbuka hijau,698.1440917999997,ha,https://data.beraukab.go.id/dataset/luas-ruang-terbuka-hijau-kabupaten-berau/resource/4605ed4f-14ec-4a8c-a6ac-7602c49b96c5,2026-12-30
+2022,Truk,4,unit,https://data.beraukab.go.id/dataset/alat-angkut-sampah-kabupaten-berau/resource/f689ac9c-5c9a-4195-b258-a7cd840e52f3,2026-12-30
+2022,Gerobak,2,unit,https://data.beraukab.go.id/dataset/alat-angkut-sampah-kabupaten-berau/resource/f689ac9c-5c9a-4195-b258-a7cd840e52f3,2026-12-30
+2022,Motor,7,unit,https://data.beraukab.go.id/dataset/alat-angkut-sampah-kabupaten-berau/resource/f689ac9c-5c9a-4195-b258-a7cd840e52f3,2026-12-30
+2022,Pikap,13,unit,https://data.beraukab.go.id/dataset/alat-angkut-sampah-kabupaten-berau/resource/f689ac9c-5c9a-4195-b258-a7cd840e52f3,2026-12-30
+2022,Ekskavator,1,unit,https://data.beraukab.go.id/dataset/alat-angkut-sampah-kabupaten-berau/resource/f689ac9c-5c9a-4195-b258-a7cd840e52f3,2026-12-30
+2022,Bulldozer,2,unit,https://data.beraukab.go.id/dataset/alat-angkut-sampah-kabupaten-berau/resource/f689ac9c-5c9a-4195-b258-a7cd840e52f3,2026-12-30

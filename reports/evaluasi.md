@@ -26,3 +26,7 @@ Semua tautan pembanding diperiksa 30 Desember 2026. Data beranda 10,86% tidak la
 ## Pembaruan uji spasial • 30 Desember 2026
 
 Sebanyak 24 ekspor berisi 175 catatan periode 2022–2025. Terdapat 87 catatan sektor informal yang diagregasi per tahun. Dari 88 catatan enam jenis fasilitas lainnya, 85 lolos uji spasial. Ini jumlah catatan fasilitas per tahun, bukan lokasi unik. Tahun 2025 mencakup 43 catatan dengan 40 titik layak peta. Koordinat komposting Long Duhung dan Lesan Dayak berada di luar batas acuan. Koordinat Rumah Kompos Azzura kosong. Ketiganya ditahan, mohon verifikasi DLHK. TPA Bujangga kini terpetakan berdasarkan ekspor resmi. Lihat [manifest](ekspor.csv) untuk URL, tanggal dan hash berkas.
+
+## Data pelengkap DLHK
+
+Pratinjau publik dibaca pada 30 Desember 2026. [13 indikator daerah](../docs/data/dlhk.csv) memiliki sumber per baris. DLHK menulis 136,44 m³/hari pada 2022 sedangkan KLH menulis 136,44 ton/hari. Minta konfirmasi unit sebelum konversi. Sebagian pratinjau XLSX tidak menampilkan angka. Satu titik RTH 2024 dapat dibaca. Data ini tidak menunjukkan cakupan spasial lengkap.
