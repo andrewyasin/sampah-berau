@@ -71,7 +71,12 @@ def simpan(path, rows):
 
 def main():
     html = open(sys.argv[1], encoding="utf-8").read() if len(sys.argv) > 1 else unduh()
-    hari = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
+    import os
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+    hari = now.date().isoformat()
+    if len(sys.argv)==1 and os.getenv('GITHUB_ENV'):
+        with open(os.environ['GITHUB_ENV'],'a',encoding='utf8') as env:
+            print('KLH_FETCHED='+now.isoformat(timespec='seconds'),file=env)
     rows = [{"tanggal_ambil": hari, **d, "sumber": URL, "metode_ambil": "web scraping otomatis"} for d in parse(html)]
     berau = [r for r in rows if "berau" in r["kabupaten"].lower()]
     if len(berau) != 1: raise SystemExit(f"Baris Berau ditemukan {len(berau)}, seharusnya 1.")
@@ -83,3 +88,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

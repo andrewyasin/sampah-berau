@@ -38,8 +38,26 @@ for ft in features:
 data['dlhk']=load('dlhk')
 assert len({(r['tahun'],r['indikator']) for r in data['dlhk']})==len(data['dlhk'])
 assert all(r['sumber'].startswith('https://data.beraukab.go.id/dataset/') and r['tanggal_ambil'] for r in data['dlhk'])
+for n in ('sipsn_berau','sipsn_kaltim','capaian','fasilitas','timbulan-sampah','rth','dlhk','informal'):
+ for r in data[n]:
+  for k,v in r.items():
+   if k.startswith('persen_') or k=='recycling_rate':
+    if v: assert 0<=float(v)<=100,(n,k)
+   elif k in ('timbulan','pengurangan','penanganan','terkelola','bsu_aktif','bsi_aktif','timbulan_ton_hari','nilai','jumlah','masuk','ton_hari','ton_tahun','rth_km2'):
+    if v: assert math.isfinite(float(v)) and float(v)>=0,(n,k)
+  if n.startswith('sipsn') and r['persen_terkelola'] and r['persen_belum_terkelola']:
+   assert abs(float(r['persen_terkelola'])+float(r['persen_belum_terkelola'])-100)<=.1
+last=data['sipsn_berau'][-1]
+assert last in data['sipsn_kaltim']
+assert len(geo['features'])==13
 data['geo']=geo['features']
+import os
+stamp=os.environ.get('KLH_FETCHED')
+if stamp:
+ assert datetime.datetime.fromisoformat(stamp).date().isoformat()==last['tanggal_ambil']
+ data['waktu']=dict(ambil=stamp,lolos=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec='seconds'))
 (D/'data.js').write_text('const data='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';',encoding='utf8')
 print('Validasi lintas tabel selesai')
 
-(D/'data/ringkasan.json').write_text(json.dumps({n:data[n] for n in ['sipsn_berau','sipsn_kaltim']},ensure_ascii=True),encoding='utf8')
+(D/'data/ringkasan.json').write_text(json.dumps({n:data[n] for n in ['sipsn_berau','sipsn_kaltim','waktu'] if n in data},ensure_ascii=True),encoding='utf8')
+
