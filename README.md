@@ -2,7 +2,7 @@
 
 [Buka dashboard](https://andrewyasin.github.io/sampah-berau/) · [Laporan Data Studio](https://datastudio.google.com/reporting/7fb58292-e564-4a06-8c1c-169b30547f17/page/tUBGG) · [SOP](panduan/SOP.md) · [Evaluasi teknis](reports/evaluasi.md)
 
-Gunakan Ringkasan untuk membaca kondisi pada tanggal pengambilan. Data tahunan memuat seri indikatif KLH. Pada Peta & fasilitas, pilih tahun, jenis dan nama fasilitas untuk melihat koordinat dan volume. Sumber data memuat CSV dan tautan KLH.
+Gunakan Ringkasan untuk membaca kondisi pada tanggal pengambilan. Tren Tahunan memakai tahun capaian terbaru untuk kartu. Grafik dan tabel tetap memperlihatkan seluruh seri. Buka tombol komposisi untuk data tambahan. Perbandingan Wilayah hanya memakai entri tidak kosong dalam tabel beranda yang sama. Rata-rata sederhana mencakup nilai nol. Pada Peta & fasilitas, pilih tahun, jenis dan nama fasilitas untuk melihat koordinat dan volume. Sumber & Metodologi memuat data pelengkap DLHK, CSV dan tautan KLH.
 
 ## Menjalankan
 
@@ -43,3 +43,10 @@ Untuk mereproduksi edisi awal, tempatkan ekspor Berau sesuai reports/ekspor.csv 
 ## Penyegaran
 
 Saat halaman dibuka dan setiap jam selama terbuka, tampilan memeriksa ringkasan.json di main dan mempertahankan hasil lokal jika jaringan gagal. Pengambilan di KLH tetap mingguan. Google Sheets membaca CSV ringkasan. Visual utama Data Studio memakai URL Embed halaman interaktif, bukan grafik native dari Sheet. Laporan dapat dilihat siapa saja dengan tautan. Data DLHK dibaca dari pratinjau tanpa perubahan portal.
+
+## Tampilan dan pemeriksaan
+
+Lima tampilan berada di docs/index.html dengan satu menu agar pengguna tidak berpindah antarsematan. Gunakan URL index.html?embed=1 untuk komponen URL Embed. Google dapat meminta persetujuan interaksi. Pilih Proceed hanya setelah memeriksa alamat GitHub Pages. Untuk layar kecil gunakan tautan dashboard mandiri. Perubahan Sheet tidak mengubah visual sematan.
+
+Waktu pengambilan dan pemeriksaan beranda dalam WITA dicatat oleh Actions di ringkasan.json. Waktu muat adalah waktu browser membuka visual. Periksa hasil kerja di tab Actions jika tanggal tidak berubah. Jika pekerjaan gagal, langkah git push tidak berjalan. Jangan menjalankan Python dengan opsi -O karena uji menggunakan assert. Untuk pembaruan manual, pertahankan semua tahun lama dan jalankan validasi sebelum mengganti data.js. Uji kelima menu, filter, tautan dan kecocokan angka dengan CSV sebelum merilis.
+
