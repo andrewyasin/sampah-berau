@@ -1,9 +1,10 @@
-<!DOCTYPE html><html lang="id"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:"><title>Dokumentasi visual Berau</title>
+<!DOCTYPE html><html lang="id"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:"><title>Dokumentasi visual Berau</title>
 <style>body{max-width:920px;margin:5% auto;font:16px Arial;color:#064e3b}textarea,img{width:100%}a{display:block;padding:12px;background:#d1fae5}</style><h1>Dokumentasi visual Berau</h1>
 <p>Tempel nama berkas dan gambar JPEG dalam format nama|base64. Gambar diproses di perangkat ini dan tidak dikirim ke server.</p><textarea aria-label="Dokumentasi"></textarea><a hidden>Unduh JPEG</a><img alt="Pratinjau">
 <script>
 const input=document.querySelector('textarea'),a=document.querySelector('a')
 input.oninput=()=>{const [key,v]=input.value.split('|')
 if(!/^[a-z0-9_-]{1,45}$/i.test(key)||!v||!v.startsWith('/9j/')||!/^[a-zA-Z0-9+/=]+$/.test(v))return
-a.download=key+'.jpg';a.textContent='Unduh '+a.download;a.href=document.querySelector('img').src='data:image/jpeg;base64,'+v;a.hidden=false;input.value=''}
+a.download=key+'.jpg';a.textContent='Unduh '+a.download;a.href=document.querySelector('img').src=URL.createObjectURL(new Blob([Uint8Array.from(atob(v),x=>x.charCodeAt(0))],{type:'image/jpeg'}));a.hidden=false;input.value=''}
 </script></html>
+
